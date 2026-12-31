@@ -1,0 +1,254 @@
+
+/* 1. Universal Selector */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 2. Body Styling */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    color: #333;
+    background-color: #f5f5ff;
+    line-height: 1.6;
+}
+
+/* 3. Navigation */
+header {
+    background-color: #252344;
+    padding: 18px 8%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 1.8rem;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+/* Pseudo-class */
+nav a:hover {
+    color: #a99fff;
+}
+
+/* 4. Hero Section */
+.hero {
+    min-height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 20px;
+
+    /* Linear Gradient Background */
+    background: linear-gradient(
+        135deg,
+        #dcd6ff,
+        #f5e6ff,
+        #e1f1ff
+    );
+}
+
+/* Profile Card */
+.profile-card {
+    background-color: white;
+    width: 90%;
+    max-width: 650px;
+    padding: 45px;
+    text-align: center;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* Profile Image */
+.profile-image {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #6c63ff;
+    margin-bottom: 20px;
+}
+
+/* Heading */
+.profile-card h1 {
+    color: #252344;
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+}
+
+/* Description */
+.profile-card h3 {
+    color: #6c63ff;
+    font-size: 1rem;
+    margin-bottom: 15px;
+}
+
+.profile-card p {
+    font-size: 1rem;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+/* Profile Button */
+.profile-button {
+    display: inline-block;
+    background: linear-gradient(90deg, #6c63ff, #9b59b6);
+    color: white;
+    padding: 12px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Pseudo-class Hover Effect */
+.profile-button:hover {
+    background: #252344;
+    transform: translateY(-4px);
+}
+
+/* 5. About Section */
+.about {
+    padding: 65px 10%;
+    text-align: center;
+    background-color: white;
+}
+
+.about h2 {
+    margin-bottom: 20px;
+}
+
+/* 6. Skills Section */
+.skills {
+    padding: 65px 10%;
+    text-align: center;
+    background: #f0edff;
+}
+
+.skills h2 {
+    margin-bottom: 30px;
+}
+
+.skill-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.skill-card {
+    background-color: white;
+    padding: 18px 35px;
+    border-radius: 12px;
+    color: #6c63ff;
+    font-weight: bold;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    background-color: #6c63ff;
+    color: white;
+    transform: scale(1.08);
+}
+
+/* 7. Contact Section */
+.contact {
+    padding: 60px 10%;
+    text-align: center;
+    background-color: #252344;
+    color: white;
+}
+
+.contact h2 {
+    color: white;
+    margin-bottom: 20px;
+}
+
+.contact p {
+    margin-bottom: 15px;
+}
+
+.contact a {
+    display: inline-block;
+    color: #c9c2ff;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+/* Link Hover */
+.contact a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+/* 8. Pseudo-elements */
+.about h2::after,
+.skills h2::after,
+.contact h2::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 4px;
+    background-color: #6c63ff;
+    margin: 10px auto;
+    border-radius: 5px;
+}
+
+/* Decorative content */
+.profile-card h1::before {
+    content: "✦ ";
+    color: #6c63ff;
+}
+
+/* 9. Footer */
+footer {
+    background-color: #19182e;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    font-size: 0.9rem;
+}
+
+/* 10. Responsive Design */
+@media (max-width: 600px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .profile-card {
+        padding: 25px;
+    }
+
+    .profile-card h1 {
+        font-size: 1.7rem;
+    }
+
+}
